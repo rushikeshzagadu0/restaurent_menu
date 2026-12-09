@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f7f5ef">
+    <meta name="description" content="Explore the seasonal menu at Saffron & Stone. Fresh, thoughtful food made for sharing.">
+    <title>Our Menu | Saffron & Stone</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="restaurent.css">
+</head>
+<body>
+    <div class="announcement">
+        <span>Good food, good company.</span>
+        <span class="announcement-detail">Open daily · 11:30 am – 10:00 pm</span>
+    </div>
+
+    <header class="site-header">
+        <a class="brand" href="#" aria-label="Saffron and Stone home">
+            <span class="brand-mark" aria-hidden="true">S<span>&</span>S</span>
+            <span class="brand-name">saffron <span>&</span> stone</span>
+        </a>
+        <nav class="main-nav" aria-label="Main navigation">
+            <a href="#our-menu" class="active">Menu</a>
+            <a href="#our-story">Our story</a>
+            <a href="#visit-us">Visit us</a>
+        </nav>
+        <div class="header-actions">
+            <label class="search-box">
+                <span class="sr-only">Search menu</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.5 4.5"></path></svg>
+                <input id="menu-search" type="search" placeholder="Find a dish" autocomplete="off">
+            </label>
+            <button class="cart-button" id="open-cart" type="button" aria-label="Open your cart">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.6a2 2 0 0 0 1.9-1.4L22 8H6"></path><circle cx="10" cy="20" r="1"></circle><circle cx="18" cy="20" r="1"></circle></svg>
+                <span>Cart</span><span class="cart-count" id="cart-count">0</span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-copy">
+                <p class="eyebrow"><span class="eyebrow-line"></span> A LITTLE SEASONAL, A LOT DELICIOUS</p>
+                <h1 id="hero-title">Made with care.<br><em>Served with joy.</em></h1>
+                <p class="hero-description">Thoughtful plates, ingredients from our neighbors, and a seat waiting just for you.</p>
+                <a class="text-link" href="#our-menu">Explore the menu <span aria-hidden="true">↘</span></a>
+                <div class="hero-note">
+                    <span class="note-icon" aria-hidden="true">✳</span>
+                    <span>Seasonal ingredients<br><strong>Always made fresh</strong></span>
+                </div>
+            </div>
+            <div class="hero-photo">
+                <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1200&q=85" alt="Freshly prepared seasonal salad with greens and vegetables">
+                <div class="photo-caption"><span class="caption-dot"></span> FROM OUR KITCHEN, WITH LOVE</div>
+                <div class="floating-note"><span>✦</span><br>made fresh<br>every day</div>
+            </div>
+        </section>
+
+        <section class="menu-section reveal" id="our-menu" aria-labelledby="menu-heading">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">PICK SOMETHING LOVELY</p>
+                    <h2 id="menu-heading">The good stuff<span>.</span></h2>
+                </div>
+                <p class="menu-intro">A few of our current favorites.<br>Made from scratch, never in a rush.</p>
+            </div>
+            <div class="menu-controls">
+                <div class="category-list" role="group" aria-label="Filter menu by category">
+                    <button class="category-button selected" type="button" data-category="All" aria-pressed="true">All dishes <span id="all-dishes-count">33</span></button>
+                    <button class="category-button" type="button" data-category="Starters" aria-pressed="false">Starters</button>
+                    <button class="category-button" type="button" data-category="Mains" aria-pressed="false">Mains</button>
+                    <button class="category-button" type="button" data-category="Pasta" aria-pressed="false">Pasta</button>
+                    <button class="category-button" type="button" data-category="Desserts" aria-pressed="false">Desserts</button>
+                    <button class="category-button" type="button" data-category="Drinks" aria-pressed="false">Drinks</button>
+                </div>
+                <p class="menu-count" id="menu-count" aria-live="polite">Showing 8 lovely things</p>
+            </div>
+            <div class="menu-grid" id="menu-grid" aria-live="polite"></div>
+            <p class="empty-message" id="empty-message" hidden>Nothing on the menu matches that. Try another search?</p>
+        </section>
+
+        <section class="visit-banner reveal" id="visit-us">
+            <div class="visit-sparkle" aria-hidden="true">✳</div>
+            <div>
+                <p class="eyebrow">YOUR TABLE IS WAITING</p>
+                <h2>Make a little time<br>for something lovely.</h2>
+            </div>
+            <a class="visit-link" href="mailto:hello@saffronandstone.example">Come say hello <span aria-hidden="true">↗</span></a>
+        </section>
+    </main>
+
+    <footer id="our-story">
+        <a class="brand footer-brand" href="#" aria-label="Saffron and Stone home">
+            <span class="brand-mark" aria-hidden="true">S<span>&</span>S</span>
+            <span class="brand-name">saffron <span>&</span> stone</span>
+        </a>
+        <p>Good food tastes better together. &copy; 2026 Saffron & Stone</p>
+        <a href="#our-menu">Back to the menu ↑</a>
+    </footer>
+
+    <div class="cart-backdrop" id="cart-backdrop" hidden></div>
+    <aside class="cart-drawer" id="cart-drawer" aria-labelledby="cart-title" aria-hidden="true">
+        <div class="drawer-header">
+            <div><p class="eyebrow">SOMETHING GOOD IS COMING</p><h2 id="cart-title">Your cart</h2></div>
+            <button class="icon-button" id="close-cart" type="button" aria-label="Close cart">×</button>
+        </div>
+        <div class="cart-items" id="cart-items"></div>
+        <div class="cart-empty" id="cart-empty"><span aria-hidden="true">✳</span><p>Your cart is looking a little light.</p><button class="text-link" id="browse-menu" type="button">Find something lovely ↗</button></div>
+        <div class="cart-footer" id="cart-footer" hidden>
+            <div class="subtotal"><span>Subtotal</span><strong id="cart-subtotal">₹0</strong></div>
+            <button class="checkout-button" id="checkout-button" type="button">Confirm your order <span aria-hidden="true">→</span></button>
+            <p>Checkout isn't connected yet — just browsing for now.</p>
+        </div>
+    </aside>
+    <dialog class="customer-dialog" id="customer-dialog" aria-labelledby="customer-dialog-title">
+        <div class="customer-dialog-header">
+            <h2 id="customer-dialog-title">Your delivery details</h2>
+            <button class="icon-button" id="close-customer-dialog" type="button" aria-label="Close details">×</button>
+        </div>
+        <form class="customer-details" id="customer-details">
+            <label for="customer-name">Name</label>
+            <input id="customer-name" name="name" type="text" autocomplete="name" required>
+            <label for="customer-address">Address</label>
+            <textarea id="customer-address" name="address" autocomplete="street-address" rows="3" required></textarea>
+            <label for="customer-phone">Phone number</label>
+            <input id="customer-phone" name="phone" type="tel" autocomplete="tel" required>
+            <p class="customer-details-note">Checkout isn't connected yet — your details won't be sent.</p>
+            <button class="checkout-button" type="submit">Submit details <span aria-hidden="true">→</span></button>
+            <p class="customer-details-status" id="customer-details-status" role="status" aria-live="polite"></p>
+        </form>
+    </dialog>
+    <dialog class="customer-dialog payment-dialog" id="payment-dialog" aria-labelledby="payment-dialog-title">
+        <div class="customer-dialog-header">
+            <h2 id="payment-dialog-title">Choose a payment method</h2>
+            <button class="icon-button" id="close-payment-dialog" type="button" aria-label="Close payment options">×</button>
+        </div>
+        <div class="payment-options" id="payment-options">
+            <fieldset>
+                <legend>How would you like to pay?</legend>
+                <label><input type="radio" name="payment-method" value="cash"> Cash</label>
+                <label><input type="radio" name="payment-method" value="card"> Card</label>
+                <label><input type="radio" name="payment-method" value="upi"> UPI</label>
+            </fieldset>
+            <p class="card-demo-notice" id="card-demo-notice" hidden>Demo only. Do not enter real card details. Nothing is stored or sent.</p>
+            <form class="card-demo-form" id="card-demo-form" autocomplete="off" hidden>
+                <label for="demo-cardholder">Cardholder name</label>
+                <input id="demo-cardholder" type="text" autocomplete="off" required>
+                <label for="demo-card-number">Demo card number</label>
+                <input id="demo-card-number" type="text" inputmode="numeric" minlength="12" maxlength="19" pattern="[0-9 ]{12,19}" autocomplete="off" required>
+                <div class="card-expiry-code">
+                    <div>
+                        <label for="demo-card-expiry">Expiry date</label>
+                        <input id="demo-card-expiry" type="month" autocomplete="off" required>
+                    </div>
+                    <div>
+                        <label for="demo-card-code">Demo CVV</label>
+                        <input id="demo-card-code" type="text" inputmode="numeric" pattern="[0-9]{3,4}" maxlength="4" autocomplete="off" required>
+                    </div>
+                </div>
+            </form>
+            <div class="upi-payment" id="upi-payment" hidden>
+                <p>Scan with a UPI app to pay <strong id="upi-amount"></strong>.</p>
+                <canvas id="upi-qr" width="240" height="240" role="img" aria-label="UPI payment QR code">UPI payment QR code</canvas>
+                <p class="upi-qr-status" id="upi-qr-status" role="status" aria-live="polite"></p>
+            </div>
+            <p class="customer-details-note" id="payment-method-note">Choose a payment method to continue.</p>
+            <button class="checkout-button" id="continue-payment" type="button" hidden>Continue <span aria-hidden="true">→</span></button>
+        </div>
+    </dialog>
+    <dialog class="customer-dialog bill-dialog" id="bill-dialog" aria-labelledby="bill-title">
+        <div class="customer-dialog-header">
+            <h2 id="bill-title">Your order bill</h2>
+            <button class="icon-button" id="close-bill" type="button" aria-label="Close bill">×</button>
+        </div>
+        <p class="bill-order-number">Order number <strong id="bill-order-number"></strong></p>
+        <p class="bill-date" id="bill-date"></p>
+        <section class="bill-customer" aria-labelledby="bill-customer-title">
+            <h3 id="bill-customer-title">Customer details</h3>
+            <dl>
+                <div><dt>Name</dt><dd id="bill-customer-name"></dd></div>
+                <div><dt>Address</dt><dd id="bill-customer-address"></dd></div>
+                <div><dt>Phone</dt><dd id="bill-customer-phone"></dd></div>
+                <div><dt>Payment method</dt><dd id="bill-payment-method"></dd></div>
+            </dl>
+        </section>
+        <section class="bill-order" aria-labelledby="bill-items-title">
+            <h3 id="bill-items-title">Order items</h3>
+            <ul id="bill-items"></ul>
+            <div class="bill-total"><span>Total</span><strong id="bill-total"></strong></div>
+        </section>
+        <button class="checkout-button" id="close-bill-button" type="button">Close bill</button>
+    </dialog>
+    <button class="floating-cart" id="floating-cart" type="button" aria-label="Open your cart" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.6a2 2 0 0 0 1.9-1.4L22 8H6"></path><circle cx="10" cy="20" r="1"></circle><circle cx="18" cy="20" r="1"></circle></svg>
+        <span>View cart</span>
+        <span class="floating-cart-summary"><span id="floating-cart-count">0</span> <span id="floating-cart-item-label">items</span> · <span id="floating-cart-total">₹0</span></span>
+    </button>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="restaurent-browser.js"></script>
+</body>
+</html>
